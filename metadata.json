@@ -1,0 +1,6 @@
+{
+  "name": "What If — 3D Anime Film Studio",
+  "description": "Code-only 3D hybrid 2.5D anime animation engine, articulated character rigs, reusable film environments, and Puppeteer + FFmpeg look-dev pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
